@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>클라우드 리더 문제풀이</title>
+<meta name="claude:search" content="Google Cloud Digital Leader 시험을 준비하는 영어 문제풀이 웹. 번호에서 문제를 고르고, 모르는 영어 단어를 눌러 한글 뜻을 보고, 정답 확인을 누르면 해석과 해설을 본다. 구글 설문지처럼 흰 바탕에 라디오 버튼이 있는 단순한 화면이다. 50문항 90분 모의고사, 오답 노트, 단어장이 있다. CDL practice quiz, flashcards, mock exam.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&family=Noto+Sans+KR:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav aria-label="메뉴"><div>
+<a href="#home">홈</a>
+<a href="#study">문제풀이</a>
+<a href="#exam">모의고사</a>
+<a href="#wrong">오답 노트</a>
+<a href="#words">단어장</a>
+</div></nav>
+<main id="app"><h1>클라우드 리더 문제풀이</h1><p>문제를 불러오고 있어요.</p></main>
+<dialog id="ask" aria-labelledby="ask-title"><h2 id="ask-title">제출할까요?</h2><p id="ask-text"></p><div><button class="btn" data-act="cancel">취소</button><button class="btn" data-act="submit">제출하기</button></div></dialog>
+<script src="dict.js"></script>
+<script src="questions.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
